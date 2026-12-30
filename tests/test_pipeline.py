@@ -5,8 +5,9 @@ import pytest
 
 from pipeline import capital, causal, plan, validate
 from pipeline.cockpit import cells
+from pipeline.extract_ir import SHEET
 from pipeline.extract_monthly import latest, split_row
-from pipeline.paths import CURATED
+from pipeline.paths import CURATED, RAW_IR
 
 
 def test_split_row_reads_current_and_prior():
@@ -91,9 +92,14 @@ def test_cells_joins_merged_rows():
 @pytest.fixture(scope="module")
 def roic():
     fin = duckdb.read_parquet(str(CURATED / "financials.parquet")).df()
-    model = capital.Model(fin)
-    out = model.run()
-    return model, out, capital.checks(model, out, fin)
+    with pytest.MonkeyPatch.context() as mp:
+        # 原本のExcelは再配布していない。無い環境（CIなど）では、抽出済みの国別台数を使う
+        if not (RAW_IR / SHEET).exists():
+            vol = duckdb.sql(f"SELECT country, region, units, cell FROM '{CURATED}/wacc_countries.parquet'").df()
+            mp.setattr(capital, "volumes", lambda: vol)
+        model = capital.Model(fin)
+        out = model.run()
+        return model, out, capital.checks(model, out, fin)
 
 
 def test_capital_inputs_tie_out(roic):
