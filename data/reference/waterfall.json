@@ -1,0 +1,414 @@
+{
+ "fy2025": {
+  "title": "2025年度 実績（対前年）",
+  "unit": "億円",
+  "start": {
+   "label": "2024年度",
+   "value": 698
+  },
+  "end": {
+   "label": "2025年度",
+   "value": 580
+  },
+  "source": "日産「2025年度決算報告」資料 p.5（20254th_presentation_306_j.pdf）",
+  "drivers": [
+   {
+    "name": "為替",
+    "value": -217,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "原材料",
+    "value": -50,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "関税",
+    "value": -2860,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "販売パフォーマンス",
+    "value": -350,
+    "kind": "施策",
+    "children": [
+     {
+      "name": "台数/構成",
+      "value": 753
+     },
+     {
+      "name": "販売費用/価格改定",
+      "value": -558
+     },
+     {
+      "name": "アフターセールス",
+      "value": -367
+     },
+     {
+      "name": "その他",
+      "value": -178
+     }
+    ]
+   },
+   {
+    "name": "モノづくりコスト",
+    "value": 2270,
+    "kind": "施策",
+    "children": [
+     {
+      "name": "生産費用",
+      "value": 298
+     },
+     {
+      "name": "物流費",
+      "value": 206
+     },
+     {
+      "name": "規制対応/商品性向上",
+      "value": 37
+     },
+     {
+      "name": "研究開発費",
+      "value": 643
+     },
+     {
+      "name": "購買",
+      "value": 947
+     },
+     {
+      "name": "その他",
+      "value": 139
+     }
+    ]
+   },
+   {
+    "name": "インフレーション",
+    "value": -950,
+    "kind": "外部",
+    "children": [
+     {
+      "name": "モノづくり",
+      "value": -774
+     },
+     {
+      "name": "その他",
+      "value": -175
+     }
+    ]
+   },
+   {
+    "name": "一過性",
+    "value": 1483,
+    "kind": "一過性",
+    "children": [
+     {
+      "name": "製品保証引当金見積りの変更",
+      "value": 289
+     },
+     {
+      "name": "米国環境規制",
+      "value": 1030
+     },
+     {
+      "name": "英国環境規制",
+      "value": 164
+     }
+    ]
+   },
+   {
+    "name": "その他",
+    "value": 556,
+    "kind": "その他",
+    "children": [
+     {
+      "name": "販売金融",
+      "value": 160
+     },
+     {
+      "name": "リマーケティング",
+      "value": 225
+     },
+     {
+      "name": "一般管理費",
+      "value": 450
+     },
+     {
+      "name": "その他",
+      "value": -279
+     }
+    ]
+   }
+  ]
+ },
+ "fy2025q4": {
+  "title": "2025年度 第4四半期（対前年同期）",
+  "unit": "億円",
+  "start": {
+   "label": "24年度4Q",
+   "value": 58
+  },
+  "end": {
+   "label": "25年度4Q",
+   "value": 681
+  },
+  "source": "日産「2025年度決算報告」資料 p.29（20254th_presentation_306_j.pdf）",
+  "drivers": [
+   {
+    "name": "為替",
+    "value": 305,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "原材料",
+    "value": -143,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "関税",
+    "value": -540,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "販売パフォーマンス",
+    "value": -232,
+    "kind": "施策",
+    "children": [
+     {
+      "name": "台数/構成",
+      "value": 264
+     },
+     {
+      "name": "販売費用/価格改定",
+      "value": -381
+     },
+     {
+      "name": "アフターセールス",
+      "value": -82
+     },
+     {
+      "name": "その他",
+      "value": -33
+     }
+    ]
+   },
+   {
+    "name": "モノづくりコスト",
+    "value": 1166,
+    "kind": "施策",
+    "children": [
+     {
+      "name": "生産費用",
+      "value": 33
+     },
+     {
+      "name": "物流費",
+      "value": 86
+     },
+     {
+      "name": "規制対応/商品性向上",
+      "value": 43
+     },
+     {
+      "name": "研究開発費",
+      "value": 196
+     },
+     {
+      "name": "購買",
+      "value": 569
+     },
+     {
+      "name": "その他",
+      "value": 239
+     }
+    ]
+   },
+   {
+    "name": "インフレーション",
+    "value": -320,
+    "kind": "外部",
+    "children": [
+     {
+      "name": "モノづくり",
+      "value": -285
+     },
+     {
+      "name": "その他",
+      "value": -35
+     }
+    ]
+   },
+   {
+    "name": "一過性",
+    "value": 670,
+    "kind": "一過性",
+    "children": [
+     {
+      "name": "米国環境規制",
+      "value": 670
+     }
+    ]
+   },
+   {
+    "name": "その他",
+    "value": -283,
+    "kind": "その他",
+    "children": [
+     {
+      "name": "販売金融",
+      "value": -9
+     },
+     {
+      "name": "リマーケティング",
+      "value": -33
+     },
+     {
+      "name": "一般管理費",
+      "value": 68
+     },
+     {
+      "name": "その他",
+      "value": -309
+     }
+    ]
+   }
+  ]
+ },
+ "fy2026plan": {
+  "title": "2026年度 会社見通し（対前年）",
+  "unit": "億円",
+  "start": {
+   "label": "2025年度",
+   "value": 580
+  },
+  "end": {
+   "label": "2026年度見通し",
+   "value": 2000
+  },
+  "source": "日産「2025年度決算報告」資料 p.9（20254th_presentation_306_j.pdf）",
+  "drivers": [
+   {
+    "name": "為替",
+    "value": -200,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "原材料",
+    "value": -850,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "関税",
+    "value": 300,
+    "kind": "外部",
+    "children": []
+   },
+   {
+    "name": "販売パフォーマンス",
+    "value": 1550,
+    "kind": "施策",
+    "children": [
+     {
+      "name": "台数/構成",
+      "value": 950
+     },
+     {
+      "name": "販売費用/価格改定",
+      "value": 600
+     }
+    ]
+   },
+   {
+    "name": "モノづくりコスト",
+    "value": 3400,
+    "kind": "施策",
+    "children": [
+     {
+      "name": "生産費用",
+      "value": 950
+     },
+     {
+      "name": "物流費/その他",
+      "value": 100
+     },
+     {
+      "name": "規制対応/商品性向上",
+      "value": 50
+     },
+     {
+      "name": "研究開発費",
+      "value": 150
+     },
+     {
+      "name": "購買",
+      "value": 2150
+     }
+    ]
+   },
+   {
+    "name": "インフレーション",
+    "value": -600,
+    "kind": "外部",
+    "children": [
+     {
+      "name": "モノづくり",
+      "value": -450
+     },
+     {
+      "name": "その他",
+      "value": -150
+     }
+    ]
+   },
+   {
+    "name": "一過性",
+    "value": -1480,
+    "kind": "一過性",
+    "children": [
+     {
+      "name": "製品保証引当金見積りの変更",
+      "value": -290
+     },
+     {
+      "name": "米国環境規制",
+      "value": -1030
+     },
+     {
+      "name": "英国環境規制",
+      "value": -160
+     }
+    ]
+   },
+   {
+    "name": "その他",
+    "value": -700,
+    "kind": "その他",
+    "children": [
+     {
+      "name": "販売金融",
+      "value": -200
+     },
+     {
+      "name": "リマーケティング",
+      "value": 200
+     },
+     {
+      "name": "一般管理費",
+      "value": 300
+     },
+     {
+      "name": "その他",
+      "value": -1000
+     }
+    ]
+   }
+  ]
+ }
+}

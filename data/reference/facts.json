@@ -1,0 +1,98 @@
+{
+ "fy2026_h1": {
+  "source": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） 2026-11-11",
+  "unit": "億円",
+  "net_sales": 60719.72,
+  "operating_profit": 800.09,
+  "ordinary_income": 359.59,
+  "net_income": -397.05,
+  "prior": {
+   "net_sales": 55786.87,
+   "operating_profit": -276.53,
+   "ordinary_income": -779.3,
+   "net_income": -2219.21
+  },
+  "forecast": {
+   "net_sales": 130000,
+   "operating_profit": 2000,
+   "net_income": 200
+  }
+ },
+ "tanshin_region_sales_fy2024": {
+  "value": 12633214,
+  "unit": "百万円",
+  "source": "20254th_financialresult_792_j.pdf p.21 所在地別情報（前連結会計年度 計）"
+ },
+ "tariff_dates": [
+  {
+   "date": "2025-04-03",
+   "label": "米国が輸入車に25%の追加関税",
+   "source": "https://www.whitehouse.gov/presidential-actions/2025/03/adjusting-imports-of-automobiles-and-autombile-parts-into-the-united-states/"
+  },
+  {
+   "date": "2025-09-16",
+   "label": "日本製の乗用車は合計15%に引下げ",
+   "source": "https://www.govinfo.gov/content/pkg/FR-2025-09-16/html/2025-17908.htm"
+  }
+ ],
+ "inventory": {
+  "unit": "千台",
+  "source": "20254th_presentation_306_j.pdf p.42",
+  "note": "中国合弁会社を除く",
+  "values": [
+   [
+    "20年度末",
+    570
+   ],
+   [
+    "21年度末",
+    250
+   ],
+   [
+    "22年度末",
+    390
+   ],
+   [
+    "23年度末",
+    600
+   ],
+   [
+    "24年度1Q",
+    640
+   ],
+   [
+    "24年度2Q",
+    640
+   ],
+   [
+    "24年度3Q",
+    660
+   ],
+   [
+    "24年度末",
+    550
+   ],
+   [
+    "25年度1Q",
+    580
+   ],
+   [
+    "25年度2Q",
+    560
+   ],
+   [
+    "25年度3Q",
+    580
+   ],
+   [
+    "25年度末",
+    530
+   ]
+  ]
+ },
+ "us_consolidated_sales_fy2025": {
+  "value": 870154,
+  "unit": "台",
+  "source": "20254th_datasheet_799.xlsx Consolidated Sales Volume U.S. (incl. Guam) 2025 Full Year"
+ }
+}

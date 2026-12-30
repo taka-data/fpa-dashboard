@@ -1,0 +1,88 @@
+{
+ "unit": "億円",
+ "source": "日産「2025年度決算報告」資料 p.41（20254th_presentation_306_j.pdf）",
+ "period": "2025年度（対前年）",
+ "volume": [
+  {
+   "region": "日本",
+   "volume": -92,
+   "mix": -4,
+   "incentive_volume": 47,
+   "total": -49
+  },
+  {
+   "region": "米国",
+   "volume": -945,
+   "mix": 570,
+   "incentive_volume": 899,
+   "total": 523
+  },
+  {
+   "region": "欧州",
+   "volume": -339,
+   "mix": 57,
+   "incentive_volume": 343,
+   "total": 61
+  },
+  {
+   "region": "メキシコ・カナダ",
+   "volume": -62,
+   "mix": -89,
+   "incentive_volume": 89,
+   "total": -63
+  },
+  {
+   "region": "その他",
+   "volume": -460,
+   "mix": 610,
+   "incentive_volume": 131,
+   "total": 281
+  },
+  {
+   "region": "合計",
+   "volume": -1898,
+   "mix": 1143,
+   "incentive_volume": 1508,
+   "total": 753
+  }
+ ],
+ "price": [
+  {
+   "region": "日本",
+   "incentive_price": 50,
+   "other": 11,
+   "total": 61
+  },
+  {
+   "region": "米国",
+   "incentive_price": -879,
+   "other": 353,
+   "total": -526
+  },
+  {
+   "region": "欧州",
+   "incentive_price": -295,
+   "other": 84,
+   "total": -210
+  },
+  {
+   "region": "メキシコ・カナダ",
+   "incentive_price": -347,
+   "other": 70,
+   "total": -277
+  },
+  {
+   "region": "その他",
+   "incentive_price": 296,
+   "other": 98,
+   "total": 394
+  },
+  {
+   "region": "合計",
+   "incentive_price": -1174,
+   "other": 616,
+   "total": -558
+  }
+ ],
+ "q4_volume_effect": -498
+}

@@ -1,0 +1,11 @@
+# 発行元の原本は再配布しない（取得は pipeline/download.py）
+data/raw/
+data/interim/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+web/dist/
+web/test-results/
+.DS_Store

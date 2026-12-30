@@ -1,0 +1,20 @@
+[project]
+name = "nissan-fpa-dashboard"
+version = "0.1.0"
+description = "公開財務情報による日産自動車の管理会計・因果推論ダッシュボード（非公式）"
+requires-python = ">=3.12"
+dependencies = ["duckdb>=1.4", "numpy>=2.0", "openpyxl>=3.1", "pandas>=2.2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]

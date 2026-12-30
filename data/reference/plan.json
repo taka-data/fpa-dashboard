@@ -1,0 +1,35 @@
+{
+ "unit": "億円",
+ "forecast_fy2025": {
+  "note": "東京証券取引所への届出の基準（中国の合弁会社は持分法）。当期純利益は親会社株主に帰属する分",
+  "revisions": [
+   {"published": "2026-02-12", "label": "第3四半期決算", "net_sales": 119000, "operating_profit": -600, "net_income": -6500, "retail_k_units": 3200,
+    "reason": "前回の見通し（売上高11兆7,000億円、営業利益−2,750億円）から上方修正",
+    "source": "日産「2025年度第3四半期決算を発表し、通期業績見通しを修正」2026年2月12日", "url": "https://global.nissannews.com/ja-JP/releases/260212-01-j"},
+   {"published": "2026-04-27", "label": "最終予想", "net_sales": 120000, "operating_profit": 500, "net_income": -5500, "retail_k_units": null,
+    "reason": "主な理由は、米国の温室効果ガス規制に関する引当金の取り崩し（一過性）。想定を上回るコスト削減と為替も寄与",
+    "source": "日産「2025年度通期連結業績見通しの修正について」2026年4月27日", "url": "https://global.nissannews.com/ja-JP/releases/260427-00-j"}
+  ]
+ },
+ "forecast_fy2026": {
+  "published": "2026-05-13", "confirmed": "2026-11-11",
+  "net_sales": 130000, "operating_profit": 2000, "net_income": 200, "usdjpy": 150, "eurjpy": 175,
+  "retail_k_units": 3300, "production_k_units": 2950, "capex": 4800, "depreciation": 2500, "rnd": 5500,
+  "source": "日産「2025年度決算報告」資料 p.7〜8、決算 参考資料（20254th_presentation_306_j.pdf、20254th_summary_544_j.pdf）。営業利益の見通しは2026年11月11日の第2四半期決算でも変わっていない"
+ },
+ "targets": {
+  "name": "経営再建計画「Re:Nissan」", "announced": "2025-05-13", "final_year": 2026,
+  "source": "有価証券報告書 2026年3月期（EDINET 書類番号 S100YH2B） 経営方針、経営環境及び対処すべき課題等",
+  "statement": "2026年度までに、自動車事業の営業利益とフリーキャッシュフローを黒字にする（関税の影響を除く）",
+  "items": [
+   {"key": "auto_op", "label": "自動車事業の営業利益（関税の影響を除く）", "target": "黒字", "target_value": 0, "unit": "億円", "due": "2026年度",
+    "actual_note": "会社は、2025年度に計画を前倒しして黒字化したと説明（決算報告 p.10）"},
+   {"key": "auto_fcf", "label": "自動車事業のフリーキャッシュフロー（関税の影響を除く）", "target": "黒字", "target_value": 0, "unit": "億円", "due": "2026年度",
+    "actual_note": "2025年度は−4,808億円（関税を含む）。会社は、2026年度は関税を含めると黒字化を想定していないと説明（質疑応答 回答4）"},
+   {"key": "fixed_cost", "label": "固定費の削減", "target": "2,500億円", "target_value": 2500, "actual": 2000, "unit": "億円", "due": "2026年度", "actual_note": "2026年3月末時点。会社の表記は「2,000億円超」"},
+   {"key": "variable_cost", "label": "変動費の削減", "target": "2,500億円", "target_value": 2500, "actual": 550, "unit": "億円", "due": "2026年度", "actual_note": "2026年3月末時点。目標は、固定費との合計5,000億円から固定費2,500億円を引いた額"},
+   {"key": "plants", "label": "車両の生産工場", "target": "10工場", "target_value": 10, "actual": 17, "unit": "工場", "due": "2027年度", "actual_note": "計画の出発点は17工場。2026年度中に6拠点を統廃合する予定（質疑応答 回答3）"},
+   {"key": "net_cash", "label": "自動車事業のネットキャッシュ", "target": "1兆円以上", "target_value": 10000, "unit": "億円", "due": "2026年度末", "actual_note": "会社の見通し。復配を検討する条件の1つでもある（質疑応答 回答4）"}
+  ]
+ }
+}
