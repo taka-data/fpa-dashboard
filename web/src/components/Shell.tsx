@@ -41,12 +41,14 @@ function Conditions({ v }: { v: View }) {
   );
 }
 
+const company = (v: View) => (v.data === "demo" ? "モデル企業" : "日産自動車");
+
 export function Shell({ s, v, count, failed, timing }: { s: Summary | null; v: View; count: number; failed: boolean; timing: boolean }) {
   const demo = v.data === "demo";
   return (
     <header className="no-print">
       <div className="site-head"><div className="wrap">
-        <a className="brand" href={href("cockpit")}>{demo ? "モデル企業" : "日産自動車"}<span aria-hidden="true">｜</span><span>{PAGE_NAME(v.page)}</span></a>
+        <a className="brand" href={href("cockpit")}>{company(v)}<span aria-hidden="true">｜</span><span>{PAGE_NAME(v.page)}</span></a>
         <div className="head-info">
           <a href={href("legacy")} aria-current={v.page === "legacy" ? "page" : undefined}>今までの経営{timing && <span className="count">計測中</span>}</a>
           {s && <><span>資料更新日 {docDate(s, v)}</span><span>市場データ観測日 {demo ? "—" : "2026.03.31"}</span></>}
@@ -76,8 +78,8 @@ export function useScroll(v: View, ready: boolean) {
     return () => removeEventListener("hashchange", on);
   }, []);
   useLayoutEffect(() => {
-    document.title = `${PAGE_NAME(v.page)}｜日産自動車の経営分析（非公式）`;
+    document.title = `${PAGE_NAME(v.page)}｜${company(v)}｜上場企業の経営分析（非公式）`;
     // 狭い画面では、選択中のタブが見える位置まで横に送る
     for (const tab of document.querySelectorAll<HTMLElement>(".tabs [aria-current], .subnav [aria-current]")) tab.parentElement!.scrollLeft = tab.offsetLeft - innerWidth / 3;
-  }, [v.page, v.tab, ready]);
+  }, [v.page, v.tab, v.data, ready]);
 }
